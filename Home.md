@@ -80,10 +80,25 @@ void recvWithEndMarker() {
 The results obtained for step 1.1 of this lab are shown in the table below.
 
 **Resistor Values Table**
-|Expected Value (&Omega;)|Measured Value (&Omega;)|Within Tolerance|
-|----------|----------|----------|
-|100K|99.89K|Yes|
-|21|45|No|
+|Expected Value (&Omega;)|Measured Value (&Omega;)|
+|----------|----------|
+red,purple,yellow gold|220k|267.8K|
+gray,red,red,gold|8.2k|8.12k|
+brown,green,green,gold|1.5M|1.48M|
+brown,black,red,gold|1k|.989kohm|
+red,red,yellow,gold|220k|218.4kohm
+blue,grey,orange,gold|68k|66.9 kohm
+red,red,orange,gold|22k|21.86kohm|
+purple,black,red,gold|1k|.985kohm|
+blue,grey,red,gold|68K|67.1kohm
+red,red,yellow,gold|330k|332.7kohm
+red,red,orange,gold|22k|21.96kohm
+yellow,purple,red,gold|4.7k|4.66kohm
+
+
+capacitors
+1nF|1.32nF
+100nF|109.5nF
 
 2. The results obtained for step 1.2 of this lab are shown in the table below.
 
