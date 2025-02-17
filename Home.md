@@ -1,5 +1,5 @@
 # Laboratory Report for Lab 4 of BAE305 Spring 2025
-# Lab 1 – 
+# Lab 4 – Go Big: Operational Amplifiers
 * By: Leah Moylan and Makenna Hull
 * Date Submitted: February __, 2025
 
