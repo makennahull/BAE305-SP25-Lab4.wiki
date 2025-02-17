@@ -5,7 +5,7 @@
 
 # Summary
 Lab goal; summary of work performed; summary of outcome
-The goal of this lab is to learn ... and ... . We measured ..., ..., using ..., ..., and .... Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki.
+The goal of this lab is to build operational amplifiers (Op Amps). These Op Amp circuits are used to look at the performance limitations of the LM741 operational amplifier. Using an oscilloscope, we looked at the signals generated from the circuit.
 
 # Materials
 List materials used in the lab (not the testing equipment, but that used to build the lab project)
