@@ -9,7 +9,13 @@ The goal of this lab is to build operational amplifiers (Op Amps). These Op Amp 
 
 # Materials
 List materials used in the lab (not the testing equipment, but that used to build the lab project)
-4 Resistors, 4 Capacitors
+-A bread board
+-LM741 Op Amp
+-Resistors: 1kΩ, 4.7kΩ, 8.2kΩ, 22kΩ, 68kΩ(2), 220kΩ, and 1.5 MΩ
+-Capacitors: 1nF and 100nF
+-10 kΩ trimmer potentiometer
+
+
 
 # Assembly Procedures
 Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
@@ -37,7 +43,8 @@ Or perhaps a nicer smaller, centered image like this (using html):
 1. Fluke 87 V DMM
 2. Oscilloscope Tektronix TS2012
 3. Function Generator
-4. Power Supply
+4. Two DC Power Supplies
+5. Digital Multimeter
 
 # Test Procedures
 This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
