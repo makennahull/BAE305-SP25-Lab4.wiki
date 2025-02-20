@@ -51,69 +51,37 @@ This section deals with the method for obtaining your results. Make sure to be c
 * To measure the equivalent resistance we placed the DMM in terminal X of R1 and terminal X on R3.
 * To measure the capacitance of the capacitor we used the DMM in mode X.
 
-If your lab requires code then this sections should be the one that describes the code. Like this:
-```c++
-void recvWithEndMarker() {
-    static byte ndx = 0;
-    char endMarker = '\n';
-    char rc;
-
-    while (mySerial.available() > 0 && newData == false) {
-        rc = mySerial.read();
-
-        if (rc != endMarker) {
-            receivedChars[ndx] = rc;
-            ndx++;
-            if (ndx >= numChars) {
-                ndx = numChars - 1;
-            }
-        }
-        else {
-            receivedChars[ndx] = '\0'; // terminate the string
-            ndx = 0;
-            newData = true;
-        }
-    }
-}
-```
 # Test Results
-The results obtained for step 1.1 of this lab are shown in the table below.
+The following two tables show the results of measuring our given resistors and capacitors.
 
-**Resistor Values Table**
+**Table One: Resistor Values**
 |Expected Value (&Omega;)|Measured Value (&Omega;)|
 |----------|----------|
-red,purple,yellow gold|270k|267.8K|
-gray,red,red,gold|8.2k|8.12k|
-brown,green,green,gold|1.5M|1.48M|
-*one used in circuit*brown,black,red,gold|1k|.989kohm|
-red,red,yellow,gold|220k|218.4kohm
-blue,grey,orange,gold|68k|66.9 kohm
-red,red,orange,gold|22k|21.86kohm| 
-purple,black,red,gold|1k|.985kohm|
-blue,grey,red,gold|68K|67.1kohm
-red,red,yellow,gold|330k|332.7kohm
-red,red,orange,gold|22k|21.96kohm
-yellow,purple,red,gold|4.7k|4.66kohm
+|270k|267.8K|
+|8.2k|8.12k|
+|1.5M|1.48M|
+|1k|.989kohm|
+|220k|218.4kohm|
+|68k|66.9 kohm|
+|22k|21.86kohm| 
+|1k|.985kohm|
+|68K|67.1kohm|
+|330k|332.7kohm|
+|22k|21.96kohm|
+|4.7k|4.66kohm|
 
 
-capacitors
-1nF|1.32nF
-100nF|109.5nF
+**Table Two: Measured Capacitance**
+|----------|----------|
+|1nF|1.32nF|
+|100nF|109.5nF|
 
-2. The results obtained for step 1.2 of this lab are shown in the table below.
 
-**Capacitor Values Table**
-|Expected Value (&mu;F)|Measured Value (&mu;F)|Within Tolerance|
-|----------|----------|----------|
-|1|1.05|Yes|
-|0.0002|0.032|No|
-
-3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
 
 # Discussion
 Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
 
-We were able to measure all the resistors and found out that only R5's value was not within the tolerance as shown in table X
+
 
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
 
@@ -122,5 +90,4 @@ Think about the lab exercises and make any interesting observation or analysis i
 # Conclusion
 Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
 
-In summary, we measured the resistance using the DMM we found out that most of the resistors fell within the tolerance.
-We also used a sensor and an Arduino controller to read a physical value. The error was acceptable/ too large. I think the resistance and capacitance measurements were long and repetitive, a better use of this time would have been to use the mathematical options of the oscilloscope.
+In summary, we measured 
