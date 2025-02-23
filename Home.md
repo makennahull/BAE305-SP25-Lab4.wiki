@@ -20,8 +20,8 @@ The goal of this lab was to learn to use Operational Amplifiers (Op Amps), build
 # Assembly Procedures
 1. We measured and recorded the actual values of all resistors and capacitors using the DMM. Results in Table 1.
 
-## Part 1 - Limits of Op Amps
-1. We built the below unity gain inverting Op Amp circuit.
+### Part 1 - Limits of Op Amps
+1. We built the below unity gain inverting Op Amp circuit on our breadboard.
 - We connected
 <p align="center">
 <img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/Circuit 2.png">
@@ -30,9 +30,59 @@ The goal of this lab was to learn to use Operational Amplifiers (Op Amps), build
   <em>Figure 1. Unity Gain Inverting Op Amp Circuit Schematic (Picture from Lab 4 Manual, Canvas)</em>
 </p>
 
-2. We collected Vo vs. Vi data
-- We adjusted the potentiometer until Vi = -15, -14, -12, -5, 0, 5, 12, 14, and 15
-- For each Vi, we measured Vo. Results in Table ??
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/">
+</p>
+<p align="center">
+  <em>Figure 2. Unity Gain Inverting Op Amp Circuit on Breadboard</em>
+</p>
+
+2. We collected Vo vs. Vi data.
+- We adjusted the potentiometer until Vi = -15, -14, -12, -5, 0, 5, 12, 14, and 15V.
+- For each Vi, we measured Vo. Results in Table ??.
+- We graphed our results against the expected gain. Results in Figure ?? in Results section.
+
+3. We built the below moderate gain inverting Op Amp circuit on our breadboard.
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/Circuit 3.png">
+</p>
+<p align="center">
+  <em>Figure 3. Moderate Gain Inverting Op Amp Circuit Schematic (Picture from Lab 4 Manual, Canvas)</em>
+</p>
+
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/">
+</p>
+<p align="center">
+  <em>Figure 4. Moderate Gain Inverting Op Amp Circuit on Breadboard</em>
+</p>
+
+4. We set the function generator to 100mV and 2kHz and connected it to node Vi in the above circuit.
+
+5. We connected the oscilloscope to the circuit and plotted Vi in channel 1 and Vo in channel 2.
+
+6. We measured amplitude of Vo and Vi and calculated the gain of the circuit. Results in Table ??.
+
+7. We built the below high-gain inverting Op Amp circuit on our breadboard.
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/Circuit 4.png">
+</p>
+<p align="center">
+  <em>Figure 5. High-Gain Inverting Op Amp Circuit Schematic (Picture from Lab 4 Manual, Canvas)</em>
+</p>
+
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/">
+</p>
+<p align="center">
+  <em>Figure 6. High-Gain Inverting Op Amp Circuit on Breadboard</em>
+</p>
+
+8. We set the function generator to 10mV and 2kHz and connected it to node Vi in the above circuit.
+
+9. We repeated steps 5 & 6 for this circuit. Results in Table ??.
+
+### Part 2 - Op Amps and Frequency Response
 
 # Test Equipment
 - Fluke 87 V DMM
@@ -51,6 +101,8 @@ Numbering corresponds to Assembly Procedures.
     - We repeated this for each capacitor
 ### Part 1 - Limits of Op Amps
 2. We set the DMM to voltage and placed one lead of the DMM at node Vi on Figure 1 and the other lead at node Vo on Figure 1.
+
+6. We used the oscilloscope cursors to measure the Amplitude of Vo and Vin. We calculated gain using the formula Gain = Vo/Vi.
 
 
 # Test Results
