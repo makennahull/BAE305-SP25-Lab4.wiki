@@ -10,7 +10,7 @@ The goal of this lab is to build operational amplifiers (Op Amps). These Op Amp 
 The goal of this lab was to learn to use Operational Amplifiers (Op Amps), build circuits containing them, and learn about their applications and limitations. We built basic amplifier and signal conducting circuits including inverting amplifying, low moderate, high gain, voltage follower, integrating, and differentiating circuits.
 
 # Materials
--A bread board
+- A bread board
 -2 DC Power Supplies (DCPS)
 -LM741 Op Amp
 -Resistors: 1kΩ, 4.7kΩ, 8.2kΩ, 22kΩ, 68kΩ(2), 220kΩ, 330kΩ, and 1.5 MΩ
