@@ -7,49 +7,40 @@
 Lab goal; summary of work performed; summary of outcome
 The goal of this lab is to build operational amplifiers (Op Amps). These Op Amp circuits are used to look at the performance limitations of the LM741 operational amplifier. Using an oscilloscope, we looked at the signals generated from the circuit.
 
+The goal of this lab was to learn to use Operational Amplifiers (Op Amps), build circuits containing them, and learn about their applications and limitations. We built basic amplifier and signal conducting circuits including inverting amplifying, low moderate, high gain, voltage follower, integrating, and differentiating circuits.
+
 # Materials
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
 -A bread board
+-2 DC Power Supplies (DCPS)
 -LM741 Op Amp
--Resistors: 1kΩ, 4.7kΩ, 8.2kΩ, 22kΩ, 68kΩ(2), 220kΩ, and 1.5 MΩ
+-Resistors: 1kΩ, 4.7kΩ, 8.2kΩ, 22kΩ, 68kΩ(2), 220kΩ, 330kΩ, and 1.5 MΩ
 -Capacitors: 1nF and 100nF
 -10 kΩ trimmer potentiometer
 
-
-
 # Assembly Procedures
-Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
+1. We measured and recorded the actual values of all resistors and capacitors using the DMM. Results in Table 1.
 
-1. What *YOU* did. How *YOU* did it.
-2. We solder the resistors to a solder bread board.
-- We set the temperature of the soldering iron to 700 &deg;C.
-- We tinned the soldering iron.
-- We made contact of the soldering iron, the component to be soldered, and some solder. Below is a picture.
+## Part 1 - Limits of Op Amps
 
-![A test image](https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/Cable.jpg)
-*Caption goes here*
 
-Or perhaps a nicer smaller, centered image like this (using html):
-<p align="center">
-<img width=50% src="https://github.com/cjarro-uky/BAE305-Lab-Template/blob/main/LED.jpg">
-</p>
-<p align="center">
-  <em>Caption goes here too</em>
-</p>
 
 
 # Test Equipment
-1. Fluke 87 V DMM
-2. Oscilloscope Tektronix TS2012
-3. Function Generator
-4. Two DC Power Supplies
-5. Digital Multimeter
+-Fluke 87 V DMM
+-Oscilloscope Tektronix TS2012
+-Function Generator
 
 # Test Procedures
-This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
-* To measure the equivalent resistance we placed the DMM in terminal X of R1 and terminal X on R3.
-* To measure the capacitance of the capacitor we used the DMM in mode X.
+## Numbering corresponds to Assembly Procedures.
+1a. Measuring actual resistance of resistors
+    - We set the DMM to resistance
+    - We placed on lead of the DMM on either side of the resistor
+    - We repeated this for each resistor
+1b. Measuring actual capacitance of capacitors
+    - We set the DMM to capacitance
+    - We placed on lead of the DMM on either side of the capacitor
+    - We repeated this for each capacitor
+
 
 # Test Results
 The following two tables show the results of measuring our given resistors and capacitors.
@@ -91,3 +82,14 @@ Think about the lab exercises and make any interesting observation or analysis i
 Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
 
 In summary, we measured 
+
+
+
+
+
+<p align="center">
+<img width=50% src="https://github.com/cjarro-uky/BAE305-Lab-Template/blob/main/LED.jpg">
+</p>
+<p align="center">
+  <em>Caption goes here too</em>
+</p>
