@@ -23,10 +23,10 @@ The goal of this lab was to learn to use Operational Amplifiers (Op Amps), build
 ## Part 1 - Limits of Op Amps
 1. We built the below unity gain inverting Op Amp circuit.
 <p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/lab 3 circuit 1.png">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/Circuit 2.png">
 </p>
 <p align="center">
-  <em>Figure 1. Circuit 1 Schematic (Picture from Lab 3 Manual, Canvas)</em>
+  <em>Figure 1. Unit gain inverting Op Amp Circuit Schematic (Picture from Lab 4 Manual, Canvas)</em>
 </p>
 
 
