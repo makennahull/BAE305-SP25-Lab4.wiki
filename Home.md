@@ -22,14 +22,17 @@ The goal of this lab was to learn to use Operational Amplifiers (Op Amps), build
 
 ## Part 1 - Limits of Op Amps
 1. We built the below unity gain inverting Op Amp circuit.
+- We connected
 <p align="center">
 <img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/Circuit 2.png">
 </p>
 <p align="center">
-  <em>Figure 1. Unit gain inverting Op Amp Circuit Schematic (Picture from Lab 4 Manual, Canvas)</em>
+  <em>Figure 1. Unity Gain Inverting Op Amp Circuit Schematic (Picture from Lab 4 Manual, Canvas)</em>
 </p>
 
-
+2. We collected Vo vs. Vi data
+- We adjusted the potentiometer until Vi = -15, -14, -12, -5, 0, 5, 12, 14, and 15
+- For each Vi, we measured Vo. Results in Table ??
 
 # Test Equipment
 - Fluke 87 V DMM
@@ -46,6 +49,8 @@ Numbering corresponds to Assembly Procedures.
     - We set the DMM to capacitance
     - We placed on lead of the DMM on either side of the capacitor
     - We repeated this for each capacitor
+### Part 1 - Limits of Op Amps
+2. We set the DMM to voltage and placed one lead of the DMM at node Vi on Figure 1 and the other lead at node Vo on Figure 1.
 
 
 # Test Results
