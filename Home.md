@@ -11,11 +11,11 @@ The goal of this lab was to learn to use Operational Amplifiers (Op Amps), build
 
 # Materials
 - A bread board
--2 DC Power Supplies (DCPS)
--LM741 Op Amp
--Resistors: 1kΩ, 4.7kΩ, 8.2kΩ, 22kΩ, 68kΩ(2), 220kΩ, 330kΩ, and 1.5 MΩ
--Capacitors: 1nF and 100nF
--10 kΩ trimmer potentiometer
+- 2 DC Power Supplies (DCPS)
+- LM741 Op Amp
+- Resistors: 1kΩ, 4.7kΩ, 8.2kΩ, 22kΩ, 68kΩ(2), 220kΩ, 330kΩ, and 1.5 MΩ
+- Capacitors: 1nF and 100nF
+- 10 kΩ trimmer potentiometer
 
 # Assembly Procedures
 1. We measured and recorded the actual values of all resistors and capacitors using the DMM. Results in Table 1.
@@ -26,17 +26,17 @@ The goal of this lab was to learn to use Operational Amplifiers (Op Amps), build
 
 
 # Test Equipment
--Fluke 87 V DMM
--Oscilloscope Tektronix TS2012
--Function Generator
+- Fluke 87 V DMM
+- Oscilloscope Tektronix TS2012
+- Function Generator
 
 # Test Procedures
-## Numbering corresponds to Assembly Procedures.
-1a. Measuring actual resistance of resistors
+Numbering corresponds to Assembly Procedures.
+1. Measuring actual resistance of resistors
     - We set the DMM to resistance
     - We placed on lead of the DMM on either side of the resistor
     - We repeated this for each resistor
-1b. Measuring actual capacitance of capacitors
+1. Measuring actual capacitance of capacitors
     - We set the DMM to capacitance
     - We placed on lead of the DMM on either side of the capacitor
     - We repeated this for each capacitor
