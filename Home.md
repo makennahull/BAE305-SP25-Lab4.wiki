@@ -111,18 +111,18 @@ The following two tables show the results of measuring our given resistors and c
 **Table One: Resistor Values**
 |Expected Value (&Omega;)|Measured Value (&Omega;)|
 |----------|----------|
-|270k|267.8K|
+|270k|267.8k|
 |8.2k|8.12k|
 |1.5M|1.48M|
-|1k|.989kohm|
-|220k|218.4kohm|
-|68k|66.9 kohm|
-|22k|21.86kohm| 
-|1k|.985kohm|
-|68K|67.1kohm|
-|330k|332.7kohm|
-|22k|21.96kohm|
-|4.7k|4.66kohm|
+|1k|.989k|
+|220k|218.4k|
+|68k|66.9 k|
+|22k|21.86k| 
+|1k|.985k|
+|68k|67.1k|
+|330k|332.7k|
+|22k|21.96k|
+|4.7k|4.66k|
 
 
 **Table Two: Measured Capacitance**
