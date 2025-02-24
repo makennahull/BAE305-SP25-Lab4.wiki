@@ -1,5 +1,5 @@
 # Laboratory Report for Lab 4 of BAE305 Spring 2025
-* Lab 4 – Go Big: Operational Amplifiers
+# Lab 4 – Go Big: Operational Amplifiers
 * By: Leah Moylan and Makenna Hull
 * Date Submitted: February __, 2025
 
@@ -126,9 +126,10 @@ The following two tables show the results of measuring our given resistors and c
 
 
 **Table Two: Measured Capacitance**
+|Expected Value (nF)|Measured Value (nF)| 
 |----------|----------|
-|1nF|1.32nF|
-|100nF|109.5nF|
+|1|1.32|
+|100|109.5|
 
 
 
@@ -144,7 +145,7 @@ Think about the lab exercises and make any interesting observation or analysis i
 # Conclusion
 Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
 
-In summary, we measured 
+In summary, we built a variety of operational amplifiers in this lab, with the goal of understanding them and their limitations.
 
 
 
