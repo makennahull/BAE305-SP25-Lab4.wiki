@@ -214,10 +214,3 @@ When looking at integrating and differentiating op-amps, you should expect the i
 # Conclusion
 
 In summary, we built a variety of operational amplifiers in this lab, with the goal of understanding them and their limitations. We found that the actual gain cannot reach the theoretical gain, the maximum output voltage cannot reach the input voltage, and LM741 op amps are not entirely symmetric. The oscilloscope was also used to look at the input and output waveforms for integrating and differentiating op-amps, which showed the output of differentiating op-amps to be the derivative of the input. With the integrating op-amp, the output was the integral of the input. For this lab, building so many different op-amps took lots of time, making it difficult to complete the entire lab during class time. While each op-amp displayed an important feature of its characteristics, having one or two less would avoid people rushing to finish at the end of the lab. 
-
-<p align="center">
-<img width=50% src="https://github.com/cjarro-uky/BAE305-Lab-Template/blob/main/LED.jpg">
-</p>
-<p align="center">
-  <em>Caption goes here too</em>
-</p>
