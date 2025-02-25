@@ -136,7 +136,7 @@ The following two tables show the results of measuring our given resistors and c
 # Discussion
 Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
 
-ompare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.**LEAH I DO NOT KNOW WHAT TO PUT FOR THIS**
+To find the theoretical gain in op-amp circuits, you can divide R2 by R1. In the moderate-gain op-amp circuit, this theoretical gain would be 40.24. We found our gain to be 37.27. In the high-gain op-amp circuit, the theoretical gain would be 1500. We found our gain to be 1239.58. It makes sense that the measured gain is less than the theoretical, 
 
 Ideally, the output voltage of op-amp circuits would be equivalent to the supply voltage. However, this is not the case in real-world applications. Op-amps reach somewhere between 1 and 2 volts lower than the max, which was 15 volts in this lab. As we see with the potentiometer in circuit one, when the input voltage is 14 volts, the output voltage is only -12.91 volts. When the input voltage moves up to 15 volts, the output voltage is -12.92 volts. This shows us that the maximum output voltage is approximately -12.92 volts. The change from positive to negative voltage is due to the fact that circuit one is an inverting op-amp. 
 
