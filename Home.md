@@ -68,7 +68,7 @@ The goal of this lab was to build operational amplifiers (Op Amps). These Op Amp
 </p>
 
 <p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/circuit #3.jpeg">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/circuit 3.jpeg">
 </p>
 <p align="center">
   <em>Figure 6. High-Gain Inverting Op Amp Circuit on Breadboard</em>
@@ -203,7 +203,7 @@ The following two tables show the results of measuring our given resistors and c
 </p>
 
 <p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/oscope #1.jpeg">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/oscope 1.jpeg">
 </p>
 <p align="center">
   <em>Figure 13. Input and Output Waveforms for Sine Wave of Integrating Op Amp Circuit</em>
@@ -224,7 +224,7 @@ The following two tables show the results of measuring our given resistors and c
 </p>
 
 <p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/oscope #4.jpeg">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/oscope 4.jpeg">
 </p>
 <p align="center">
   <em>Figure 16. Input and Output Waveforms for Sine Wave of Differentiating Op Amp Circuit</em>
