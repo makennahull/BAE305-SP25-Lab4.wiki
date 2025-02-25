@@ -4,7 +4,6 @@
 * Date Submitted: February 24, 2025
 
 # Summary
-
 The goal of this lab is to build operational amplifiers (Op Amps). These Op Amp circuits are used to look at the performance limitations of the LM741 operational amplifier. Using an oscilloscope, we looked at the signals generated from the circuit.
 
 The goal of this lab was to learn to use Operational Amplifiers (Op Amps), build circuits containing them, and learn about their applications and limitations. We built basic amplifier and signal conducting circuits including inverting amplifying, low moderate, high gain, voltage follower, integrating, and differentiating circuits.
@@ -136,7 +135,7 @@ The following two tables show the results of measuring our given resistors and c
 # Discussion
 Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
 
-To find the theoretical gain in op-amp circuits, you can divide R2 by R1. In the moderate-gain op-amp circuit, this theoretical gain would be 40.24. We found our gain to be 37.27. In the high-gain op-amp circuit, the theoretical gain would be 1500. We found our gain to be 1239.58. It makes sense that the measured gain is less than the theoretical, 
+To find the theoretical gain in op-amp circuits, you can divide R2 by R1. In the moderate-gain op-amp circuit, this theoretical gain would be 40.24. We found our gain to be 37.27. In the high-gain op-amp circuit, the theoretical gain would be 1500. We found our gain to be 1239.58. It makes sense that the measured gain is less than the theoretical, as the op-amp gain decreases at higher frequencies. 
 
 Ideally, the output voltage of op-amp circuits would be equivalent to the supply voltage. However, this is not the case in real-world applications. Op-amps reach somewhere between 1 and 2 volts lower than the max, which was 15 volts in this lab. As we see with the potentiometer in circuit one, when the input voltage is 14 volts, the output voltage is only -12.91 volts. When the input voltage moves up to 15 volts, the output voltage is -12.92 volts. This shows us that the maximum output voltage is approximately -12.92 volts. The change from positive to negative voltage is due to the fact that circuit one is an inverting op-amp. 
 
@@ -147,11 +146,7 @@ When looking at integrating and differentiating op-amps, you should expect the i
 # Conclusion
 Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
 
-In summary, we built a variety of operational amplifiers in this lab, with the goal of understanding them and their limitations. The oscilloscope was also used to look at the input and output waveforms for integrating and differentiating op-amps.  
-
-
-
-
+In summary, we built a variety of operational amplifiers in this lab, with the goal of understanding them and their limitations. We found that the actual gain cannot reach the theoretical gain, the maximum output voltage cannot reach the input voltage, and LM741 op amps are not entirely symmetric. The oscilloscope was also used to look at the input and output waveforms for integrating and differentiating op-amps, which showed the output of differentiating op-amps to be the derivative of the input. With the integrating op-amp, the output was the integral of the input. For this lab, building so many different op-amps took lots of time, making it difficult to complete the entire lab during class time. While each op-amp displayed an important feature of its characteristics, having one or two less would avoid people rushing to finish at the end of lab. 
 
 <p align="center">
 <img width=50% src="https://github.com/cjarro-uky/BAE305-Lab-Template/blob/main/LED.jpg">
