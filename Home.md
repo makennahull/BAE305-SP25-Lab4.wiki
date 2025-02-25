@@ -80,6 +80,66 @@ The goal of this lab was to build operational amplifiers (Op Amps). These Op Amp
 9. We repeated steps 5 & 6 for this circuit. Results in Table ??.
 
 ### Part 2 - Op Amps and Frequency Response
+1. We built the below Voltage Follower Op Amp circuit on our breadboard.
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/Circuit 5.png">
+</p>
+<p align="center">
+  <em>Figure 7. Voltage Follower Op Amp Circuit Schematic (Picture from Lab 4 Manual, Canvas)</em>
+</p>
+
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/">
+</p>
+<p align="center">
+  <em>Figure 8. Voltage Follower Op Amp Circuit on Breadboard</em>
+</p>
+
+2. We connected the function generator to node Vi in the circuit and set the amplitude to 1V and the frequency to 2 kHz.
+
+3. We connected the oscilloscope to node Vi and Vo on the circuit and collected Vo vs. Vi data.
+
+4. We built the below integrating Op Amp circuit on our breadboard.
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/Circuit 6.png">
+</p>
+<p align="center">
+  <em>Figure 9. Integrating Op Amp Circuit Schematic (Picture from Lab 4 Manual, Canvas)</em>
+</p>
+
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/">
+</p>
+<p align="center">
+  <em>Figure 10. Integrating Op Amp Circuit on Breadboard</em>
+</p>
+
+5. We connected the function generator to node Vi on the circuit and set it to 4 kHz and 1V and connected the oscilloscope to nodes Vi and Vo on the circuit.
+
+6. We set the function generator to sine, square, and triangle waves and took pictures of the input and output waveforms of the oscilloscope for each wave type.
+
+7. We changed the voltage and frequency of the function generator and noted differences.
+
+8. We built the below differentiating Op Amp circuit on our breadboard.
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/Circuit 7.png">
+</p>
+<p align="center">
+  <em>Figure 11. Differentiating Op Amp Circuit Schematic (Picture from Lab 4 Manual, Canvas)</em>
+</p>
+
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/">
+</p>
+<p align="center">
+  <em>Figure 12. Differentiating Op Amp Circuit on Breadboard</em>
+</p>
+
+9. We connected the function generator to node Vi on the circuit and set it to 1 kHz and 2V and connected the oscilloscope to nodes Vi and Vo on the circuit.
+
+10. We set the function generator to sine, square, and triangle waves and took pictures of the input and output waveforms of the oscilloscope for each wave type.
+
+11. We changed the voltage and frequency of the function generator and noted differences.
 
 # Test Equipment
 - Fluke 87 V DMM
