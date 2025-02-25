@@ -36,7 +36,7 @@ The goal of this lab was to build operational amplifiers (Op Amps). These Op Amp
 2. We collected Vo vs. Vi data.
 - We adjusted the potentiometer until Vi = -15, -14, -12, -5, 0, 5, 12, 14, and 15V.
 - For each Vi, we measured Vo. Results in Table 3.
-- We graphed our results against the expected gain. Results in Figure 13 in Results section.
+- We graphed our results against the expected gain. Results in Figure 12 in Results section.
 
 3. We built the below moderate gain inverting Op Amp circuit on our breadboard.
 <p align="center">
@@ -47,7 +47,7 @@ The goal of this lab was to build operational amplifiers (Op Amps). These Op Amp
 </p>
 
 <p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/Circuit2.jpeg">
 </p>
 <p align="center">
   <em>Figure 4. Moderate Gain Inverting Op Amp Circuit on Breadboard</em>
@@ -68,7 +68,7 @@ The goal of this lab was to build operational amplifiers (Op Amps). These Op Amp
 </p>
 
 <p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/circuit #3.jpeg">
 </p>
 <p align="center">
   <em>Figure 6. High-Gain Inverting Op Amp Circuit on Breadboard</em>
@@ -106,12 +106,7 @@ The goal of this lab was to build operational amplifiers (Op Amps). These Op Amp
   <em>Figure 9. Integrating Op Amp Circuit Schematic (Picture from Lab 4 Manual, Canvas)</em>
 </p>
 
-<p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/">
-</p>
-<p align="center">
-  <em>Figure 10. Integrating Op Amp Circuit on Breadboard</em>
-</p>
+(We forgot to take a picture of the integrating Op Amp circuit built on our breadboard).
 
 5. We connected the function generator to node Vi on the circuit and set it to 4 kHz and 1V and connected the oscilloscope to nodes Vi and Vo on the circuit.
 
@@ -124,14 +119,14 @@ The goal of this lab was to build operational amplifiers (Op Amps). These Op Amp
 <img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/Circuit 7.png">
 </p>
 <p align="center">
-  <em>Figure 11. Differentiating Op Amp Circuit Schematic (Picture from Lab 4 Manual, Canvas)</em>
+  <em>Figure 10. Differentiating Op Amp Circuit Schematic (Picture from Lab 4 Manual, Canvas)</em>
 </p>
 
 <p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/circuit 6.jpg">
 </p>
 <p align="center">
-  <em>Figure 12. Differentiating Op Amp Circuit on Breadboard</em>
+  <em>Figure 11. Differentiating Op Amp Circuit on Breadboard</em>
 </p>
 
 9. We connected the function generator to node Vi on the circuit and set it to 1 kHz and 2V and connected the oscilloscope to nodes Vi and Vo on the circuit.
@@ -201,12 +196,11 @@ The following two tables show the results of measuring our given resistors and c
 |15|-12.92|
 
 <p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/Screenshot 2025-02-24 223204.png">
+<img width=85% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/Screenshot 2025-02-24 223204.png">
 </p>
 <p align="center">
-  <em>Figure 13. Graph of Part 1 Lab Data vs. Expected Gain</em>
+  <em>Figure 12. Graph of Part 1 Lab Data vs. Expected Gain</em>
 </p>
-
 
 # Discussion
 
