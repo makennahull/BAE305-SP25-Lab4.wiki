@@ -57,7 +57,7 @@ The goal of this lab was to build operational amplifiers (Op Amps). These Op Amp
 
 5. We connected the oscilloscope to the circuit and plotted Vi in channel 1 and Vo in channel 2.
 
-6. We measured amplitude of Vo and Vi and calculated the gain of the circuit. Results in Table ??.
+6. We measured amplitude of Vo and Vi and calculated the gain of the circuit.
 
 7. We built the below high-gain inverting Op Amp circuit on our breadboard.
 <p align="center">
@@ -76,7 +76,7 @@ The goal of this lab was to build operational amplifiers (Op Amps). These Op Amp
 
 8. We set the function generator to 10mV and 2kHz and connected it to node Vi in the above circuit.
 
-9. We repeated steps 5 & 6 for this circuit. Results in Table ??.
+9. We repeated steps 5 & 6 for this circuit.
 
 ### Part 2 - Op Amps and Frequency Response
 1. We built the below Voltage Follower Op Amp circuit on our breadboard.
