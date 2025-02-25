@@ -87,12 +87,7 @@ The goal of this lab was to build operational amplifiers (Op Amps). These Op Amp
   <em>Figure 7. Voltage Follower Op Amp Circuit Schematic (Picture from Lab 4 Manual, Canvas)</em>
 </p>
 
-<p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/">
-</p>
-<p align="center">
-  <em>Figure 8. Voltage Follower Op Amp Circuit on Breadboard</em>
-</p>
+(We forgot to take a picture of the Voltage Follower Op Amp circuit built on our breadboard).
 
 2. We connected the function generator to node Vi in the circuit and set the amplitude to 1V and the frequency to 2 kHz.
 
@@ -103,10 +98,15 @@ The goal of this lab was to build operational amplifiers (Op Amps). These Op Amp
 <img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/Circuit 6.png">
 </p>
 <p align="center">
-  <em>Figure 9. Integrating Op Amp Circuit Schematic (Picture from Lab 4 Manual, Canvas)</em>
+  <em>Figure 8. Integrating Op Amp Circuit Schematic (Picture from Lab 4 Manual, Canvas)</em>
 </p>
 
-(We forgot to take a picture of the integrating Op Amp circuit built on our breadboard).
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/circuit 5.jpg">
+</p>
+<p align="center">
+  <em>Figure 9. Integrating Op Amp Circuit on Breadboard</em>
+</p>
 
 5. We connected the function generator to node Vi on the circuit and set it to 4 kHz and 1V and connected the oscilloscope to nodes Vi and Vo on the circuit.
 
