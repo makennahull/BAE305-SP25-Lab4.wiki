@@ -110,7 +110,7 @@ The goal of this lab was to build operational amplifiers (Op Amps). These Op Amp
 
 5. We connected the function generator to node Vi on the circuit and set it to 4 kHz and 1V and connected the oscilloscope to nodes Vi and Vo on the circuit.
 
-6. We set the function generator to sine, square, and triangle waves and took pictures of the input and output waveforms of the oscilloscope for each wave type.
+6. We set the function generator to sine, square, and triangle waves and took pictures of the input and output waveforms of the oscilloscope for each wave type. See figures 13-15 in Results section.
 
 7. We changed the voltage and frequency of the function generator and noted differences.
 
@@ -131,7 +131,7 @@ The goal of this lab was to build operational amplifiers (Op Amps). These Op Amp
 
 9. We connected the function generator to node Vi on the circuit and set it to 1 kHz and 2V and connected the oscilloscope to nodes Vi and Vo on the circuit.
 
-10. We set the function generator to sine, square, and triangle waves and took pictures of the input and output waveforms of the oscilloscope for each wave type.
+10. We set the function generator to sine, square, and triangle waves and took pictures of the input and output waveforms of the oscilloscope for each wave type. See figures 16-18 in Results section.
 
 11. We changed the voltage and frequency of the function generator and noted differences.
 
