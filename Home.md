@@ -4,7 +4,7 @@
 * Date Submitted: February 24, 2025
 
 # Summary
-Lab goal; summary of work performed; summary of outcome
+
 The goal of this lab is to build operational amplifiers (Op Amps). These Op Amp circuits are used to look at the performance limitations of the LM741 operational amplifier. Using an oscilloscope, we looked at the signals generated from the circuit.
 
 The goal of this lab was to learn to use Operational Amplifiers (Op Amps), build circuits containing them, and learn about their applications and limitations. We built basic amplifier and signal conducting circuits including inverting amplifying, low moderate, high gain, voltage follower, integrating, and differentiating circuits.
