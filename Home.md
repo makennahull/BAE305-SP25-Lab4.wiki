@@ -200,6 +200,13 @@ The following two tables show the results of measuring our given resistors and c
 |14|-12.91|
 |15|-12.92|
 
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/Screenshot 2025-02-24 223204.png">
+</p>
+<p align="center">
+  <em>Figure 13. Graph of Part 1 Lab Data vs. Expected Gain</em>
+</p>
+
 
 # Discussion
 
