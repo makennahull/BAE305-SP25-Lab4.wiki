@@ -19,7 +19,6 @@ The goal of this lab was to build operational amplifiers (Op Amps). These Op Amp
 
 ### Part 1 - Limits of Op Amps
 1. We built the below unity gain inverting Op Amp circuit on our breadboard.
-- We connected
 <p align="center">
 <img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/Circuit 2.png">
 </p>
@@ -28,7 +27,7 @@ The goal of this lab was to build operational amplifiers (Op Amps). These Op Amp
 </p>
 
 <p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/Circuit1.jpeg">
 </p>
 <p align="center">
   <em>Figure 2. Unity Gain Inverting Op Amp Circuit on Breadboard</em>
