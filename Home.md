@@ -36,7 +36,7 @@ The goal of this lab was to build operational amplifiers (Op Amps). These Op Amp
 2. We collected Vo vs. Vi data.
 - We adjusted the potentiometer until Vi = -15, -14, -12, -5, 0, 5, 12, 14, and 15V.
 - For each Vi, we measured Vo. Results in Table 3.
-- We graphed our results against the expected gain. Results in Figure ?? in Results section.
+- We graphed our results against the expected gain. Results in Figure 13 in Results section.
 
 3. We built the below moderate gain inverting Op Amp circuit on our breadboard.
 <p align="center">
@@ -199,6 +199,7 @@ The following two tables show the results of measuring our given resistors and c
 |12|-12.04|
 |14|-12.91|
 |15|-12.92|
+
 
 # Discussion
 
