@@ -188,7 +188,18 @@ The following two tables show the results of measuring our given resistors and c
 |1|1.32|
 |100|109.5|
 
-
+**Table Three: Vin and Vout in an inverting op-amp**
+|Input Voltage (volts)|Output Voltage (volts)|
+|----------|----------|
+|-15|14.24|
+|-14|14.1|
+|-12|12.08|
+|-5|5.06|
+|0|0.001|
+|5|-5.08|
+|12|-12.04|
+|14|-12.91|
+|15|-12.92|
 
 # Discussion
 
