@@ -136,16 +136,18 @@ The following two tables show the results of measuring our given resistors and c
 # Discussion
 Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
 
+ompare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.**LEAH I DO NOT KNOW WHAT TO PUT FOR THIS**
 
+Ideally, the output voltage of op-amp circuits would be equivalent to the supply voltage. However, this is not the case in real-world applications. Op-amps reach somewhere between 1 and 2 volts lower than the max, which was 15 volts in this lab. As we see with the potentiometer in circuit one, when the input voltage is 14 volts, the output voltage is only -12.91 volts. When the input voltage moves up to 15 volts, the output voltage is -12.92 volts. This shows us that the maximum output voltage is approximately -12.92 volts. The change from positive to negative voltage is due to the fact that circuit one is an inverting op-amp. 
 
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+No, the LM741 op-amps are not perfectly symmetric. When the input voltage was negative, the output voltage was closer to the rails. For example, with an input voltage of -15 volts, the output voltage was 14.24 volts. Comparatively, with an input voltage of positive 15 volts, the output voltage was only -12.92 volts. In the middle range of voltages, from -12 to 12 volts, the positive and negative voltages performed more symmetrically. 
 
-Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab.
+When looking at integrating and differentiating op-amps, you should expect the input and output waveforms to be the integral/derivative of each other. For the sine wave with the integrating circuit, the output was a negative cosine wave. Similarly, the sine wave in the differentiating circuit produced an output of a cosine wave. With the triangle waves, the output for the differentiating circuit was a square wave. The integrating circuit produces a "rounded" sine wave. The square wave of the integrating circuit has an output of a triangular wave. In the differentiating circuit, the square wave produces a series of spikes, which end up looking somewhat like rounded triangles. So, the output was the derivative of the input in the differentiating op-amp, while the output was the integral of the input in the integrating op-amp. 
 
 # Conclusion
 Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
 
-In summary, we built a variety of operational amplifiers in this lab, with the goal of understanding them and their limitations.
+In summary, we built a variety of operational amplifiers in this lab, with the goal of understanding them and their limitations. The oscilloscope was also used to look at the input and output waveforms for integrating and differentiating op-amps.  
 
 
 
