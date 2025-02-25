@@ -224,7 +224,7 @@ The following two tables show the results of measuring our given resistors and c
 </p>
 
 <p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/oscope 11.jpg">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/oscope 4.jpg">
 </p>
 <p align="center">
   <em>Figure 16. Input and Output Waveforms for Sine Wave of Differentiating Op Amp Circuit</em>
