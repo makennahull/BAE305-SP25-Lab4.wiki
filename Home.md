@@ -203,52 +203,45 @@ The following two tables show the results of measuring our given resistors and c
 </p>
 
 <p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/Circuit1.jpeg">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/oscope #1.jpeg">
 </p>
 <p align="center">
   <em>Figure 13. Input and Output Waveforms for Sine Wave of Integrating Op Amp Circuit</em>
 </p>
 
 <p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/Circuit1.jpeg">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/oscope 12.jpg">
 </p>
 <p align="center">
   <em>Figure 14. Input and Output Waveforms for Square Wave of Integrating Op Amp Circuit</em>
 </p>
 
 <p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/Circuit1.jpeg">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/oscope 13.jpg">
 </p>
 <p align="center">
   <em>Figure 15. Input and Output Waveforms for Triangle Wave of Integrating Op Amp Circuit</em>
 </p>
 
 <p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/Circuit1.jpeg">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/oscope #4.jpeg">
 </p>
 <p align="center">
   <em>Figure 16. Input and Output Waveforms for Sine Wave of Differentiating Op Amp Circuit</em>
 </p>
 
 <p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/Circuit1.jpeg">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/oscope 12.jpg">
 </p>
 <p align="center">
-  <em>Figure 17. Input and Output Waveforms for Sine Wave of Differentiating Op Amp Circuit</em>
-</p>
-
-<p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/Circuit1.jpeg">
-</p>
-<p align="center">
-  <em>Figure 18. Input and Output Waveforms for Square Wave of Differentiating Op Amp Circuit</em>
+  <em>Figure 17. Input and Output Waveforms for Square Wave of Differentiating Op Amp Circuit</em>
 </p>
 
 <p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/Circuit1.jpeg">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/oscope 13.jpg">
 </p>
 <p align="center">
-  <em>Figure 19. Input and Output Waveforms for Triangle Wave of Differentiating Op Amp Circuit</em>
+  <em>Figure 18. Input and Output Waveforms for Triangle Wave of Differentiating Op Amp Circuit</em>
 </p>
 
 # Discussion
