@@ -202,6 +202,55 @@ The following two tables show the results of measuring our given resistors and c
   <em>Figure 12. Graph of Part 1 Lab Data vs. Expected Gain</em>
 </p>
 
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/Circuit1.jpeg">
+</p>
+<p align="center">
+  <em>Figure 13. Input and Output Waveforms for Sine Wave of Integrating Op Amp Circuit</em>
+</p>
+
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/Circuit1.jpeg">
+</p>
+<p align="center">
+  <em>Figure 14. Input and Output Waveforms for Square Wave of Integrating Op Amp Circuit</em>
+</p>
+
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/Circuit1.jpeg">
+</p>
+<p align="center">
+  <em>Figure 15. Input and Output Waveforms for Triangle Wave of Integrating Op Amp Circuit</em>
+</p>
+
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/Circuit1.jpeg">
+</p>
+<p align="center">
+  <em>Figure 16. Input and Output Waveforms for Sine Wave of Differentiating Op Amp Circuit</em>
+</p>
+
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/Circuit1.jpeg">
+</p>
+<p align="center">
+  <em>Figure 17. Input and Output Waveforms for Sine Wave of Differentiating Op Amp Circuit</em>
+</p>
+
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/Circuit1.jpeg">
+</p>
+<p align="center">
+  <em>Figure 18. Input and Output Waveforms for Square Wave of Differentiating Op Amp Circuit</em>
+</p>
+
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab4/blob/main/Circuit1.jpeg">
+</p>
+<p align="center">
+  <em>Figure 19. Input and Output Waveforms for Triangle Wave of Differentiating Op Amp Circuit</em>
+</p>
+
 # Discussion
 
 To find the theoretical gain in op-amp circuits, you can divide R2 by R1. In the moderate-gain op-amp circuit, this theoretical gain would be 40.24. We found our gain to be 37.27. In the high-gain op-amp circuit, the theoretical gain would be 1500. We found our gain to be 1239.58. It makes sense that the measured gain is less than the theoretical, as the op-amp gain decreases at higher frequencies. 
